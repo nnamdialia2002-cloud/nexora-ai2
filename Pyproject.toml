@@ -1,0 +1,9 @@
+[project]
+name = "nexora-ai"
+version = "1.0.0"
+dependencies = [
+    "flet==1.1.4",
+    "requests",
+]
+
+[tool.flet]
