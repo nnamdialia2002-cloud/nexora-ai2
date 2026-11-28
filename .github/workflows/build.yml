@@ -14,7 +14,10 @@ jobs:
           sudo apt install -y git zip unzip openjdk-17-jdk python3-pip autoconf libtool pkg-config zlib1g-dev libncurses-dev cmake libffi-dev libssl-dev
           pip install buildozer cython==0.29.36
       - name: Build APK
-        run: buildozer -v android debug
+        run: |
+          yes | buildozer -v android debug
+        env:
+          ANDROID_SDK_LICENSE: "24333f8a63b6825a656882fa2f249289"
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
